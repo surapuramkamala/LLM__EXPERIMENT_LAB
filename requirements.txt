@@ -1,0 +1,6 @@
+openai
+google-genai
+python-dotenv
+pydantic
+pytest
+ollama
